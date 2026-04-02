@@ -1,0 +1,16 @@
+model: test_model
+dataset: test_dataset
+quant:
+  k:
+    enabled: true
+    qdtype: int4
+    granularity: per_channel
+    scheme: symmetric
+
+  v:
+    enabled: true
+    qdtype: int2
+    granularity: per_token
+    scheme: symmetric
+
+eval: test_eval
